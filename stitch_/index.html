@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artdini 亞丁尼義式麵屋 | 台中義式口碑首選</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Artdini</div>
+            <div class="nav-links">
+                <a href="#" class="active">首頁</a>
+                <a href="#menu">菜單</a>
+                <a href="#locations">分店資訊</a>
+                <a href="#story">關於我們</a>
+            </div>
+            <button class="btn-primary">線上點餐</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHCkGFreX6raiXRDCw5sLRSbiZVGWrzC3RDs12EtrhHRcFzfFo7b2Xt0T6KQ6V4l2iEnyTzMaZlGNWtGg1QUYzzLP3eFmO25MVNXGP-9qRejL1A4ssiKf_WlAZBiTMTWIj3r1WpfxNRafS8-rV3D6L9subi1SpkAwULbksVdAMbQdwIbOC0BOg3F97yOsNcdNI4A9WMSrqF2QnxgTe4sIu4tk7UUpSD0NB7n7lQ2qlbrIFzS3KcbLzG6_PYuZHOzJXScpKe2fTLsQ" alt="Signature Pasta">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container relative">
+            <div class="hero-content">
+                <h1>亞丁尼義式麵屋<br>感受最純粹的義式美味</h1>
+                <p class="body-lg">在台中，與您分享平價卻不平凡的料理溫度。溫暖、熱情，如同步入義大利的現代廚房。</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})">查看菜單</button>
+                    <button class="btn-outline" onclick="document.getElementById('locations').scrollIntoView({behavior: 'smooth'})">尋找分店</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Bento Grid -->
+    <section class="section" style="background-color: var(--clr-surface-container-highest);">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="material-symbols-outlined">eco</span>
+                    </div>
+                    <h3>新鮮食材</h3>
+                    <p>每日嚴選新鮮食材，從基底醬汁到精選海鮮，每一口都是對美味的堅持。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="material-symbols-outlined">payments</span>
+                    </div>
+                    <h3>平實價格</h3>
+                    <p>讓高品質義式料理不再遙不可及，用最平實的價格享受頂級的視覺與味蕾盛宴。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="material-symbols-outlined">restaurant_menu</span>
+                    </div>
+                    <h3>多樣選擇</h3>
+                    <p>豐富的醬汁選擇與多樣化的麵食搭配，滿足每一位老饕挑剔的胃口。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Teaser (Our Story) -->
+    <section id="story" class="section story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-image">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlpieoKGnInU85XQwqK2_5g_pi4ICTgxX_NBp162rhYK2rQNgu5S_whXTjdRTvconm5ZGQ1oMmZ1lpaE37c2DOd4coN-Wil0QxanG1f4QnvR6jfC3BqDak1zJCarU0cuh8L5JsfZ6hbwBuhGMaMfiiZ4iPbzLVJCZRc1Gk7gjAuYssoPEEdaXRQRDyWZSGKRDut8gH7fexZwHckujmhdnNpjWp_rcV4Gec8k9nO3ucDTChNE9TvlednL0WovlSyuUILHRCLE8-gww" alt="Restaurant Interior">
+                    <div class="story-badge">
+                        <div class="year">Since 2014</div>
+                        <div style="color: var(--clr-on-surface-variant); font-size: 14px;">台中義式口碑首選</div>
+                    </div>
+                </div>
+                <div class="story-content">
+                    <span class="label-sm" style="color: var(--clr-primary); margin-bottom: 16px; display: block;">Our Story</span>
+                    <h2>傳承熱情，手作一份<br>屬於台中的溫暖</h2>
+                    <p class="body-lg">
+                        亞丁尼義式麵屋誕生於對美食的純粹熱愛。我們相信，真正的美味不應僅存於高價餐廳，更應該是街頭巷尾都能享受到的日常幸福。在溫馨的原木氛圍中，每一盤義大利麵都承載著主廚對火侯的精準掌控與對調味的極致追求。
+                    </p>
+                    <button class="btn-text">
+                        了解更多關於亞丁尼 
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Menu -->
+    <section id="menu" class="section" style="background-color: var(--clr-background);">
+        <div class="container">
+            <div class="menu-header">
+                <span class="label-sm" style="color: var(--clr-secondary); margin-bottom: 8px; display: block;">Chef's Recommendation</span>
+                <h2>主廚推薦料理</h2>
+                <p style="color: var(--clr-on-surface-variant);">人氣必點，感受亞丁尼的靈魂風味</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Card 1 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8TogG3SMj7fgwnUNgVVXUExL05gD2ip311QIKxrGh1BSXB6s-AoDRUag8dxD2JNlQzvBdrHAkIaCo2qX5I1fec_6nehroiSDHWWxMYKwHvkmRP19e6HpniCLD_t3lIAnNpBK6yNennZ-aXcrA9zPw84FoNlUy2jXoMxCGvQrL2CKS7A0UlKE3QSLmkXoLUzPprkxWn11Fezs51rApx2nzKKC0F4P59Qho_A2ozMiZrsqhYiTN1BbOn4x-j1OXv_-cK4sGltJVQ1o" alt="Creamy Bacon Pasta">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-title-row">
+                            <h3>奶油培根義大利麵</h3>
+                            <span class="tag tag-hot">HOT</span>
+                        </div>
+                        <div class="menu-price-row">
+                            <span class="menu-subtitle">Creamy Carbonara</span>
+                            <div class="dotted-leader"></div>
+                            <span class="menu-price">$168</span>
+                        </div>
+                        <button class="btn-card">查看詳情</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxKl5vTjXIVerrSK8ju8LuYoAksPPWnhBxeAe__vP20k8TVOSM9cQx6ljuLF4vmFVXsjCAF7eFL1yYYnbKkl3p7YUnSm_9QxFbexkDlvjwX9QspJIn_ylokQVDxPCui-9bpoayw4Jmrei8dYWTnUE0jFdJyvJPkJkYarBHBGR5puMlnIDQH_PlhC0KGtQ9zj7QUkrWc1vJ8M_UbQDetII1SldUg_5UDyCZYfrbQGo-RRvKMSscy5f8x7Ym2gOa37WU8LM5e-Ag0tE" alt="Pesto Clam Pasta">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-title-row">
+                            <h3>青醬蛤蜊義大利麵</h3>
+                            <span class="tag tag-chef">CHEF</span>
+                        </div>
+                        <div class="menu-price-row">
+                            <span class="menu-subtitle">Pesto Clam</span>
+                            <div class="dotted-leader"></div>
+                            <span class="menu-price">$198</span>
+                        </div>
+                        <button class="btn-card">查看詳情</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrap">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXDpw2ujRa5_Weo5bzKWep486e_tPyjeQ4AXNq2eYJojfMd28_Vd7lhXfQ90dKwrYW38kBYRJUGfFhYq7KC4DsiGxIR2s-InA4DjXmFUNQmUGwMu45bD-Pi3GZl96wKEA7G3JupPXzqhkJzFUFWYYsWD_Mvob4ka3EnM0kvzXSrizgo21IYcAih8PDfztIqdIXLiG2adrMPSyfphJbymozws52Mei9bhBxGL86zQXntRZ6CpWEPG7dz7N9JxUZ3u5uxDWa5IYm-sg" alt="Seafood Risotto">
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-title-row">
+                            <h3>主廚海鮮燉飯</h3>
+                            <span class="tag tag-hot">SIGNATURE</span>
+                        </div>
+                        <div class="menu-price-row">
+                            <span class="menu-subtitle">Seafood Risotto</span>
+                            <div class="dotted-leader"></div>
+                            <span class="menu-price">$228</span>
+                        </div>
+                        <button class="btn-card">查看詳情</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 48px;">
+                <button class="btn-primary" style="padding: 16px 40px; font-size: 16px;">瀏覽完整菜單</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="locations" class="section" style="background-color: var(--clr-surface-container-low);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 48px;">
+                <span class="label-sm" style="color: var(--clr-primary); margin-bottom: 8px; display: block;">Our Locations</span>
+                <h2>在台中的各個角落遇見亞丁尼</h2>
+                <p class="body-lg" style="color: var(--clr-on-surface-variant); max-width: 600px; margin: 16px auto 0;">
+                    我們在台中設有多家分店，不論是在精明商圈、一中商圈還是逢甲商圈，都能找到那份專屬的義式溫情。
+                </p>
+            </div>
+
+            <div class="location-grid">
+                <!-- Store Info -->
+                <div class="store-info-list">
+                    <div class="location-item active">
+                        <div>
+                            <h3 class="loc-name active">一中店</h3>
+                            <p class="loc-addr">台中市北區三民路三段126巷6號</p>
+                            <div class="loc-details">
+                                <span class="material-symbols-outlined" style="font-size: 20px;">schedule</span>
+                                <span>11:30 - 21:00</span>
+                                <span class="material-symbols-outlined" style="font-size: 20px; margin-left: 8px;">call</span>
+                                <span>04-1234-5678</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="location-item">
+                        <div>
+                            <h3 class="loc-name">精誠店</h3>
+                            <p class="loc-addr">台中市西區精誠路177號</p>
+                            <div class="loc-details">
+                                <span class="material-symbols-outlined" style="color: var(--clr-on-surface-variant); font-size: 20px;">schedule</span>
+                                <span>11:30 - 21:00</span>
+                                <span class="material-symbols-outlined" style="color: var(--clr-on-surface-variant); font-size: 20px; margin-left: 8px;">call</span>
+                                <span>04-8765-4321</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary" style="margin-top: 8px; width: 100%;">查看全部分店與營業時間</button>
+                </div>
+
+                <!-- Boxed Embedded Map -->
+                <div class="map-box">
+                    <iframe src="https://maps.google.com/maps?q=亞丁尼義式麵屋一中店&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h4>Artdini 亞丁尼義式麵屋</h4>
+                    <p>傳承熱情，手作一份屬於台中的溫暖。提供平價、美味且用心的義式料理。</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h5>快速連結</h5>
+                        <a href="#menu">線上菜單</a>
+                        <a href="#locations">分店資訊</a>
+                        <a href="#story">品牌故事</a>
+                        <a href="#">最新消息</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>顧客服務</h5>
+                        <a href="#">聯絡我們</a>
+                        <a href="#">常見問題</a>
+                        <a href="#">隱私權政策</a>
+                        <a href="#">服務條款</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Artdini 亞丁尼義式麵屋. All Rights Reserved.</p>
+                <div class="social-icons">
+                    <span class="material-symbols-outlined">public</span>
+                    <span class="material-symbols-outlined">share</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

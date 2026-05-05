@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Be+Vietnam+Pro:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#566342",
+                    "primary": "#9b3f25",
+                    "outline": "#89726c",
+                    "on-tertiary-fixed": "#2b1700",
+                    "surface-variant": "#e9e1dc",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#ffb5a1",
+                    "inverse-on-surface": "#f8efea",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#f8bb73",
+                    "surface-container-high": "#efe6e2",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#5c6948",
+                    "secondary-fixed-dim": "#bdcca4",
+                    "on-tertiary-fixed-variant": "#663e00",
+                    "on-secondary-fixed": "#141f06",
+                    "on-surface-variant": "#56423d",
+                    "outline-variant": "#ddc0b9",
+                    "tertiary-fixed": "#ffddb9",
+                    "surface": "#fff8f5",
+                    "on-secondary-fixed-variant": "#3f4b2d",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#d9e8bf",
+                    "surface-container": "#f5ece7",
+                    "surface-container-low": "#fbf2ed",
+                    "on-primary-fixed": "#3b0800",
+                    "background": "#fff8f5",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#bb563b",
+                    "inverse-primary": "#ffb5a1",
+                    "on-primary-fixed-variant": "#7f2a12",
+                    "on-background": "#1e1b18",
+                    "surface-dim": "#e1d8d4",
+                    "surface-container-highest": "#e9e1dc",
+                    "on-surface": "#1e1b18",
+                    "surface-bright": "#fff8f5",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#d9e8bf",
+                    "inverse-surface": "#34302c",
+                    "on-primary-container": "#fffbff",
+                    "tertiary-container": "#9b6a2b",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#9e4127",
+                    "tertiary": "#7f5214",
+                    "primary-fixed": "#ffdbd1",
+                    "on-tertiary-container": "#fffbff",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-desktop": "40px",
+                    "container-max": "1200px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "stack-sm": "8px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Be Vietnam Pro"],
+                    "h2": ["Noto Serif"],
+                    "h3": ["Noto Serif"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "h1": ["Noto Serif"],
+                    "label-sm": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dotted-leader {
+            border-bottom: 2px dotted #ddc0b9;
+            flex-grow: 1;
+            margin: 0 8px;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full flex justify-between items-center px-6 md:px-12 py-4 z-50 bg-stone-50/90 backdrop-blur-md border-b border-stone-200 shadow-sm">
+<div class="max-w-[1200px] mx-auto w-full flex justify-between items-center">
+<div class="text-2xl font-bold font-serif text-[#C05A3E]">Artdini</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8 font-serif text-base font-medium">
+<a class="text-[#C05A3E] border-b-2 border-[#C05A3E] pb-1" href="#">Home</a>
+<a class="text-stone-600 hover:text-[#C05A3E] transition-colors" href="#">Menu</a>
+<a class="text-stone-600 hover:text-[#C05A3E] transition-colors" href="#">Locations</a>
+<a class="text-stone-600 hover:text-[#C05A3E] transition-colors" href="#">About Us</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm hover:opacity-90 transition-all active:scale-95">
+                Order Online
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Signature Pasta" class="w-full h-full object-cover" data-alt="close-up of a steaming plate of creamy carbonara pasta with fresh herbs and parmesan, warm golden lighting, elegant restaurant background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHCkGFreX6raiXRDCw5sLRSbiZVGWrzC3RDs12EtrhHRcFzfFo7b2Xt0T6KQ6V4l2iEnyTzMaZlGNWtGg1QUYzzLP3eFmO25MVNXGP-9qRejL1A4ssiKf_WlAZBiTMTWIj3r1WpfxNRafS8-rV3D6L9subi1SpkAwULbksVdAMbQdwIbOC0BOg3F97yOsNcdNI4A9WMSrqF2QnxgTe4sIu4tk7UUpSD0NB7n7lQ2qlbrIFzS3KcbLzG6_PYuZHOzJXScpKe2fTLsQ"/>
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-6 md:px-12 text-white">
+<h1 class="font-h1 text-white mb-4 max-w-2xl">亞丁尼義式麵屋 - 感受最純粹的義式美味</h1>
+<p class="font-body-lg text-white/90 mb-8 max-w-xl">在台中，與您分享平價卻不平凡的料理溫度。</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-sm hover:shadow-lg transition-all">查看菜單</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-lg font-label-sm hover:bg-white/20 transition-all">尋找分店</button>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-24 max-w-[1200px] mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container p-8 rounded-xl flex flex-col items-center text-center group hover:bg-primary-container transition-all duration-500">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors shadow-sm">
+<span class="material-symbols-outlined text-3xl">eco</span>
+</div>
+<h3 class="font-h3 mb-3">新鮮食材</h3>
+<p class="text-on-surface-variant font-body-md">每日嚴選新鮮食材，從基底醬汁到精選海鮮，每一口都是對美味的堅持。</p>
+</div>
+<div class="bg-surface-container p-8 rounded-xl flex flex-col items-center text-center group hover:bg-primary-container transition-all duration-500">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors shadow-sm">
+<span class="material-symbols-outlined text-3xl">payments</span>
+</div>
+<h3 class="font-h3 mb-3">平實價格</h3>
+<p class="text-on-surface-variant font-body-md">讓高品質義式料理不再遙不可及，用最平實的價格享受頂級的視覺與味蕾盛宴。</p>
+</div>
+<div class="bg-surface-container p-8 rounded-xl flex flex-col items-center text-center group hover:bg-primary-container transition-all duration-500">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors shadow-sm">
+<span class="material-symbols-outlined text-3xl">restaurant_menu</span>
+</div>
+<h3 class="font-h3 mb-3">多樣選擇</h3>
+<p class="text-on-surface-variant font-body-md">豐富的醬汁選擇與多樣化的麵食搭配，滿足每一位老饕挑剔的胃口。</p>
+</div>
+</div>
+</section>
+<!-- About Teaser (Editorial Layout) -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-[1200px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Restaurant Interior" class="w-full h-full object-cover" data-alt="warm inviting restaurant interior with wooden furniture, soft atmospheric lighting, and rustic Italian decor elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlpieoKGnInU85XQwqK2_5g_pi4ICTgxX_NBp162rhYK2rQNgu5S_whXTjdRTvconm5ZGQ1oMmZ1lpaE37c2DOd4coN-Wil0QxanG1f4QnvR6jfC3BqDak1zJCarU0cuh8L5JsfZ6hbwBuhGMaMfiiZ4iPbzLVJCZRc1Gk7gjAuYssoPEEdaXRQRDyWZSGKRDut8gH7fexZwHckujmhdnNpjWp_rcV4Gec8k9nO3ucDTChNE9TvlednL0WovlSyuUILHRCLE8-gww"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl hidden md:block border border-outline-variant">
+<p class="font-h2 text-primary">Since 2014</p>
+<p class="text-on-surface-variant">台中義式口碑首選</p>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<span class="text-primary font-label-sm mb-4 block">OUR STORY</span>
+<h2 class="font-h2 text-on-surface mb-6">傳承熱情，手作一份屬於台中的溫暖</h2>
+<p class="text-on-surface-variant font-body-lg mb-8">
+                        亞丁尼義式麵屋誕生於對美食的純粹熱愛。我們相信，真正的美味不應僅存於高價餐廳，更應該是街頭巷尾都能享受到的日常幸福。在溫馨的原木氛圍中，每一盤義大利麵都承載著主廚對火侯的精準掌控與對調味的極致追求。
+                    </p>
+<button class="flex items-center gap-2 text-primary font-label-sm group">
+                        了解更多關於亞丁尼 
+                        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Featured Menu "The Platter" Carousel Style -->
+<section class="py-24 max-w-[1200px] mx-auto px-6 md:px-12">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-h2 text-on-surface">主廚推薦料理</h2>
+<p class="text-on-surface-variant">人氣必點，感受亞丁尼的靈魂風味</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Creamy Bacon Pasta" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="creamy carbonara pasta with crispy bacon and fresh parsley, top-down view, soft texture detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8TogG3SMj7fgwnUNgVVXUExL05gD2ip311QIKxrGh1BSXB6s-AoDRUag8dxD2JNlQzvBdrHAkIaCo2qX5I1fec_6nehroiSDHWWxMYKwHvkmRP19e6HpniCLD_t3lIAnNpBK6yNennZ-aXcrA9zPw84FoNlUy2jXoMxCGvQrL2CKS7A0UlKE3QSLmkXoLUzPprkxWn11Fezs51rApx2nzKKC0F4P59Qho_A2ozMiZrsqhYiTN1BbOn4x-j1OXv_-cK4sGltJVQ1o"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-on-surface">奶油培根義大利麵</h3>
+<span class="bg-secondary-container text-on-secondary-fixed-variant text-[12px] px-2 py-1 rounded">HOT</span>
+</div>
+<div class="flex items-center mb-6">
+<span class="text-on-surface-variant">Creamy Carbonara</span>
+<div class="dotted-leader"></div>
+<span class="text-primary font-bold">$168</span>
+</div>
+<button class="mt-auto w-full border border-primary text-primary py-3 rounded-lg font-label-sm group-hover:bg-primary group-hover:text-white transition-all">
+                            查看詳情
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Pesto Clam Pasta" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="pesto pasta with fresh clams and cherry tomatoes, vibrant green color, dramatic side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxKl5vTjXIVerrSK8ju8LuYoAksPPWnhBxeAe__vP20k8TVOSM9cQx6ljuLF4vmFVXsjCAF7eFL1yYYnbKkl3p7YUnSm_9QxFbexkDlvjwX9QspJIn_ylokQVDxPCui-9bpoayw4Jmrei8dYWTnUE0jFdJyvJPkJkYarBHBGR5puMlnIDQH_PlhC0KGtQ9zj7QUkrWc1vJ8M_UbQDetII1SldUg_5UDyCZYfrbQGo-RRvKMSscy5f8x7Ym2gOa37WU8LM5e-Ag0tE"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-on-surface">青醬蛤蜊義大利麵</h3>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant text-[12px] px-2 py-1 rounded">CHEF</span>
+</div>
+<div class="flex items-center mb-6">
+<span class="text-on-surface-variant">Pesto Clam</span>
+<div class="dotted-leader"></div>
+<span class="text-primary font-bold">$198</span>
+</div>
+<button class="mt-auto w-full border border-primary text-primary py-3 rounded-lg font-label-sm group-hover:bg-primary group-hover:text-white transition-all">
+                            查看詳情
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Seafood Risotto" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="rich tomato seafood risotto with shrimp and mussels, elegant plating on rustic ceramic dish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXDpw2ujRa5_Weo5bzKWep486e_tPyjeQ4AXNq2eYJojfMd28_Vd7lhXfQ90dKwrYW38kBYRJUGfFhYq7KC4DsiGxIR2s-InA4DjXmFUNQmUGwMu45bD-Pi3GZl96wKEA7G3JupPXzqhkJzFUFWYYsWD_Mvob4ka3EnM0kvzXSrizgo21IYcAih8PDfztIqdIXLiG2adrMPSyfphJbymozws52Mei9bhBxGL86zQXntRZ6CpWEPG7dz7N9JxUZ3u5uxDWa5IYm-sg"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-h3 text-on-surface">主廚海鮮燉飯</h3>
+<span class="bg-secondary-container text-on-secondary-fixed-variant text-[12px] px-2 py-1 rounded">SIGNATURE</span>
+</div>
+<div class="flex items-center mb-6">
+<span class="text-on-surface-variant">Seafood Risotto</span>
+<div class="dotted-leader"></div>
+<span class="text-primary font-bold">$228</span>
+</div>
+<button class="mt-auto w-full border border-primary text-primary py-3 rounded-lg font-label-sm group-hover:bg-primary group-hover:text-white transition-all">
+                            查看詳情
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Location CTA -->
+<section class="relative py-32 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Taichung City" class="w-full h-full object-cover opacity-20 grayscale" data-alt="abstract city map background of Taichung with soft focus and muted tones" data-location="Taichung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAunTMhs15lXID7Mx6Cj8dNbcBeSYnbJBnXCsbDw0d2xwx0zO144kVkjBQlC8REtGQlO5lApqw0ihlI6ml-rrB3wOZ9rgxTDjqHEVPwvsQCKmpjYMh73DntqE39_ie1POwzh1ztgCjsrSwSdew7kZC6sYEpjr7IztHmWmSgF8iLE3Ow7pgWgERyu72NwBgZ-Xax7kIocZt0v1rfHIsxhZG7hHFmNMmImUEEFyt_foVDagcl8AzS0BAQlxNfXpAGWvI5toNuSciTdBo"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-6 md:px-12">
+<div class="max-w-lg">
+<span class="text-primary font-label-sm mb-4 block">FIND US</span>
+<h2 class="font-h2 text-on-surface mb-6">在台中的各個角落，遇見亞丁尼</h2>
+<p class="text-on-surface-variant font-body-lg mb-8">
+                        我們在台中設有多家分店，不論是在精明商圈、一中商圈還是逢甲商圈，都能找到那份專屬的義式溫情。
+                    </p>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-4 p-4 bg-white/50 backdrop-blur rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-bold">精明店</p>
+<p class="text-sm text-on-surface-variant">台中市西區精明九街</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 bg-white/50 backdrop-blur rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-bold">一中店</p>
+<p class="text-sm text-on-surface-variant">台中市北區三民路三段</p>
+</div>
+</div>
+</div>
+<button class="mt-8 bg-primary text-on-primary px-10 py-4 rounded-full font-label-sm shadow-lg hover:shadow-primary/20 transition-all">
+                        查看全部分店
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 md:px-12 mt-auto flex flex-col md:flex-row justify-between items-center gap-6 max-w-[1200px] mx-auto bg-stone-100 border-t border-stone-200">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<div class="text-xl font-bold font-serif text-stone-800">Artdini 亞丁尼義式麵屋</div>
+<p class="text-stone-500 font-serif text-sm">© 2024 Artdini 亞丁尼義式麵屋. All Rights Reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-serif text-sm">
+<a class="text-stone-500 hover:text-[#C05A3E] underline-offset-4 hover:underline" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-[#C05A3E] underline-offset-4 hover:underline" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-[#C05A3E] underline-offset-4 hover:underline" href="#">Contact Us</a>
+<a class="text-stone-500 hover:text-[#C05A3E] underline-offset-4 hover:underline" href="#">Join Our Team</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center text-stone-600 hover:bg-[#C05A3E] hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center text-stone-600 hover:bg-[#C05A3E] hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</footer>
+</body></html>

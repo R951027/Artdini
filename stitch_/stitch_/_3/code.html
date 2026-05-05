@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffdbd1",
+                    "primary-fixed-dim": "#ffb5a1",
+                    "inverse-surface": "#34302c",
+                    "tertiary-fixed": "#ffddb9",
+                    "tertiary": "#7f5214",
+                    "on-tertiary-fixed": "#2b1700",
+                    "on-primary-fixed-variant": "#7f2a12",
+                    "secondary-container": "#d9e8bf",
+                    "inverse-on-surface": "#f8efea",
+                    "surface-container-highest": "#e9e1dc",
+                    "inverse-primary": "#ffb5a1",
+                    "tertiary-fixed-dim": "#f8bb73",
+                    "surface-variant": "#e9e1dc",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "outline": "#89726c",
+                    "primary-container": "#bb563b",
+                    "on-error-container": "#93000a",
+                    "secondary": "#566342",
+                    "on-primary-container": "#fffbff",
+                    "surface-container-low": "#fbf2ed",
+                    "surface-container-high": "#efe6e2",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#663e00",
+                    "on-tertiary-container": "#fffbff",
+                    "background": "#fff8f5",
+                    "secondary-fixed-dim": "#bdcca4",
+                    "surface-dim": "#e1d8d4",
+                    "on-secondary-fixed": "#141f06",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#d9e8bf",
+                    "surface": "#fff8f5",
+                    "tertiary-container": "#9b6a2b",
+                    "on-secondary-fixed-variant": "#3f4b2d",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#1e1b18",
+                    "on-secondary-container": "#5c6948",
+                    "on-surface-variant": "#56423d",
+                    "on-background": "#1e1b18",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "primary": "#9b3f25",
+                    "surface-container": "#f5ece7",
+                    "surface-tint": "#9e4127",
+                    "surface-bright": "#fff8f5",
+                    "on-primary-fixed": "#3b0800",
+                    "outline-variant": "#ddc0b9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "32px",
+                    "margin-desktop": "40px",
+                    "container-max": "1200px",
+                    "unit": "8px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "stack-sm": "8px"
+            },
+            "fontFamily": {
+                    "h1": ["Noto Serif"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "h3": ["Noto Serif"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "h2": ["Noto Serif"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .store-card:hover .store-image {
+            transform: scale(1.05);
+        }
+        .map-container::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(255,248,245,0) 0%, rgba(255,248,245,1) 100%);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-stone-50/95 dark:bg-stone-950/95 backdrop-blur-md fixed top-0 w-full z-50 border-b border-orange-100/50 dark:border-stone-800 shadow-sm shadow-orange-900/5">
+<nav class="flex justify-between items-center h-20 px-6 md:px-12 max-w-[1200px] mx-auto">
+<div class="text-2xl font-bold font-serif text-orange-800 dark:text-orange-200">Artdini</div>
+<div class="hidden md:flex items-center space-x-8 font-serif tracking-tight">
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-700 transition-colors" href="#">Menu</a>
+<a class="text-orange-800 dark:text-orange-400 font-bold border-b-2 border-orange-800 dark:border-orange-400 pb-1" href="#">Locations</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-700 transition-colors" href="#">Our Story</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-orange-700 transition-colors" href="#">Reservations</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-stone-600 dark:text-stone-400 hover:bg-orange-50/50 dark:hover:bg-stone-900 p-2 rounded-full transition-all">shopping_bag</button>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-lg font-semibold hover:bg-primary-container transition-all active:scale-95">Order Now</button>
+<button class="md:hidden material-symbols-outlined text-stone-600">menu</button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[614px] min-h-[400px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Taichung City Dusk" class="w-full h-full object-cover brightness-[0.7]" data-alt="atmospheric wide shot of Taichung city street at dusk with glowing warm street lights, soft evening sky, and urban silhouettes in high resolution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClw3M_onPv3Wz4F3FL_QroAzVLddbcrsrJuhmaEy_Eqx2LozdwJcmB1s756KPq7sRjJ0dYuT3OPIzeoaNG8ldFJtTSqtWCIUPT3Esw-arObsrbzEG8_NYid0skEz_n4lfsFFCUjOLyMtZ_5YAFXxd8yEpx47fzVudZlPwEEzCnJrbJPwlsw8CsMoRYdvrFtWfAM3_MQlntZvCZ177qde_EvdZ_DqUtIsRq6uoIrWg2nkhw6g3TJpGOmr-ZC9Z8aAFSbNE2KqGszWc"/>
+</div>
+<div class="relative z-10 text-center px-6">
+<h1 class="font-h1 text-h1 text-surface mb-4 drop-shadow-lg">Find Artdini Near You</h1>
+<p class="font-body-lg text-body-lg text-primary-fixed drop-shadow-md max-w-2xl mx-auto">
+                    Bringing the authentic flavors of Italian pasta houses to every corner of Taichung.
+                </p>
+</div>
+</section>
+<!-- Interactive Map Placeholder -->
+<section class="relative -mt-16 z-20 px-6 md:px-12 max-w-[1200px] mx-auto">
+<div class="bg-surface-container-high rounded-xl shadow-xl overflow-hidden border border-outline-variant aspect-[21/9] relative group">
+<div class="absolute inset-0 map-container">
+<img alt="Styled Map" class="w-full h-full object-cover opacity-60 grayscale-[0.5]" data-alt="stylized architectural plan of a city map with minimalist lines, warm cream tones, and soft terracotta accents representing location pins" data-location="Taichung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLrMx7IB1r9nOUDz05mUm4y30i-6Gxfb5sQW-fcGc2avVMdDoDmum6A5d8L8ZW2EygngQC_ujn84uXKI3hVRqtKaJjgcK-P_mLUCqy6KuzkqQDGZgeFkyupek2EWyy09qg3xaVqx4BED6rHQg4tkW3GiHDcMjACUmwHGlYy7ze99L7XQNd2HU7UekiWbcaHiHQ-9sLWiQXKDrrXtb6voLLlH1u6M0NC3pTmxYhcmcteiWo-4HA1erhwDNux_1NAoshnLKwRFevKxg"/>
+</div>
+<!-- Pins -->
+<div class="absolute top-1/3 left-1/4 z-20 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="bg-surface px-3 py-1 rounded-full text-xs font-bold shadow-sm border border-primary/20">一中店</span>
+</div>
+<div class="absolute top-1/2 left-1/2 z-20 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="bg-surface px-3 py-1 rounded-full text-xs font-bold shadow-sm border border-primary/20">精誠店</span>
+</div>
+<div class="absolute bottom-1/4 right-1/3 z-20 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="bg-surface px-3 py-1 rounded-full text-xs font-bold shadow-sm border border-primary/20">逢甲店</span>
+</div>
+</div>
+</section>
+<!-- Store List -->
+<section class="py-20 px-6 md:px-12 max-w-[1200px] mx-auto">
+<div class="mb-12">
+<h2 class="font-h2 text-h2 text-on-surface mb-2">Our Locations</h2>
+<div class="w-20 h-1 bg-primary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<!-- Store Card 1 -->
+<div class="store-card group bg-surface-container-low rounded-xl overflow-hidden border border-surface-container-highest transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5">
+<div class="h-64 overflow-hidden relative">
+<img alt="一中店 Interior" class="store-image w-full h-full object-cover transition-transform duration-500" data-alt="elegant italian restaurant interior with rustic wooden tables, warm hanging pendant lights, and decorative terracotta jars in soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3eyIUSYK1uuz0qpH0ZOkPhUH9DZS63h-O-LnC5x1XK8ltsWQ3sy0ok_z0R-l_No2dUAuRDv1qzboeOgibPZx5Ki0ZKYYJlbHNY16Tu250hpagcFg2If6WYmwQVYm6P4nvlqfHKp4a9Js_FMVOGyr1RpaBljZ1QMHjP0oPjRVnvxJSZLshAE9gltSxJiGm1DjYexPQTT2H05YU_15Ju-3sDwdl_4u4V-e7vqzn7AWYdZ9FNegVB01wwKRJEoCP3bVVL-CuAe8iv_U"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase">Flagship</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-h3 text-h3 text-primary mb-1">一中店 (Yizhong)</h3>
+<p class="text-on-surface-variant font-label-sm">North District, Taichung</p>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">location_on</span>
+<span class="text-body-md">台中市北區一中街100號</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">schedule</span>
+<span class="text-body-md">11:30 - 21:00 (Daily)</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">call</span>
+<span class="text-body-md">04-1234-5678</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 border border-primary text-primary px-4 py-3 rounded-lg font-bold hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-sm">map</span>
+                                Google Maps
+                            </button>
+<button class="bg-primary text-on-primary px-4 py-3 rounded-lg font-bold hover:bg-primary-container transition-all shadow-lg shadow-primary/20">
+                                Call to Book
+                            </button>
+</div>
+</div>
+</div>
+<!-- Store Card 2 -->
+<div class="store-card group bg-surface-container-low rounded-xl overflow-hidden border border-surface-container-highest transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5">
+<div class="h-64 overflow-hidden relative">
+<img alt="精誠店 Interior" class="store-image w-full h-full object-cover transition-transform duration-500" data-alt="modern cozy restaurant setting with green plants, white tiled walls, and warm ambient sunlight through a large window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw3_aIizeQ0WvPaWmFlTQII5l4PkqVEDnD8znJsTzIfZIoBXbvHDKQ9t8fIGHJiSsdw7Ghr4CdqIqbMnVqEVjob7P4bRT42IcDBvC6lqMXctd9wXLhhGowp09z-enUMXsh1XGwzIzO29I1R8giIKXa0V3cJD8wcF3GVMwKfEm3J3Nr_WI4ycur-ihlYeI5cVgJ6svLTpYFRUEkfw3JFplKGMBgBBGTiNe4u1EyIxLgpKldZd11Fyb-q8muqgkNwGaMusO91rsrfgg"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-h3 text-h3 text-primary mb-1">精誠店 (Jingcheng)</h3>
+<p class="text-on-surface-variant font-label-sm">West District, Taichung</p>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">location_on</span>
+<span class="text-body-md">台中市西區精誠路200號</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">schedule</span>
+<span class="text-body-md">11:30 - 21:00 (Daily)</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">call</span>
+<span class="text-body-md">04-8765-4321</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 border border-primary text-primary px-4 py-3 rounded-lg font-bold hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-sm">map</span>
+                                Google Maps
+                            </button>
+<button class="bg-primary text-on-primary px-4 py-3 rounded-lg font-bold hover:bg-primary-container transition-all shadow-lg shadow-primary/20">
+                                Call to Book
+                            </button>
+</div>
+</div>
+</div>
+<!-- Store Card 3 -->
+<div class="store-card group bg-surface-container-low rounded-xl overflow-hidden border border-surface-container-highest transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5">
+<div class="h-64 overflow-hidden relative">
+<img alt="逢甲店 Interior" class="store-image w-full h-full object-cover transition-transform duration-500" data-alt="vibrant bistro entrance at night with warm Edison bulbs and a modern glass facade displaying people dining inside" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJX2Cfu6MhvMYqxwbrz1A66KI-QsgwW4LIQ8g_Jc64PaNGB2G4Tx73CP3ajDXuRGIjmTniDcLdUOx0iJHTytmdWJd5mILCF9I8EXC0IsiG5qaNex2Q0u46oRU35CgsL7QFvtKue3r7EeHCFQP57pq9cvs0EROXMcOZq9lT1eumfwdayYRngPjxE3d7cCQPK1kb3yNN9qXMvsjtHg6H9MJSNPze2erNMj3-IfJsKCGL-UyIfjRG56i4vR1uPFihS9NHpMZHMD8iX28"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-h3 text-h3 text-primary mb-1">逢甲店 (Fengjia)</h3>
+<p class="text-on-surface-variant font-label-sm">Xitun District, Taichung</p>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">location_on</span>
+<span class="text-body-md">台中市西屯區福星路300號</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">schedule</span>
+<span class="text-body-md">11:30 - 21:00 (Daily)</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">call</span>
+<span class="text-body-md">04-2233-4455</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 border border-primary text-primary px-4 py-3 rounded-lg font-bold hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-sm">map</span>
+                                Google Maps
+                            </button>
+<button class="bg-primary text-on-primary px-4 py-3 rounded-lg font-bold hover:bg-primary-container transition-all shadow-lg shadow-primary/20">
+                                Call to Book
+                            </button>
+</div>
+</div>
+</div>
+<!-- Store Card 4 -->
+<div class="store-card group bg-surface-container-low rounded-xl overflow-hidden border border-surface-container-highest transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5">
+<div class="h-64 overflow-hidden relative">
+<img alt="工學店 Interior" class="store-image w-full h-full object-cover transition-transform duration-500" data-alt="intimate pasta house dining booth with leather seating and soft warm light illuminating a table set with wine glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnBu-ziYUB0XHNZKqyXHGqegSvs0LqCbKzIvM154AksSQ6h1D1RcmpSrwVfiLVPgW86pnGHE1-56U_qC6SO18VoZj55jgHFv4RZ4W8hwiR_yznGwxbL93veN9zukLFLJ-nDtAxKKbi6fV2LUbsje4fSFt4xYaZoJHU9Afdqbbov7tdXUqoCM0Tg56MxvhQo0RSM_FLE5jwIFjsf9RfnkELo29F_qHgxt7iIdtYMXX7HZWKOBsuOUtZjsK-nQDIFhGWB34QQ1g4hAw"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-h3 text-h3 text-primary mb-1">工學店 (Gongxue)</h3>
+<p class="text-on-surface-variant font-label-sm">South District, Taichung</p>
+</div>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">location_on</span>
+<span class="text-body-md">台中市南區工學路400號</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">schedule</span>
+<span class="text-body-md">11:30 - 21:00 (Daily)</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/70">call</span>
+<span class="text-body-md">04-9988-7766</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 border border-primary text-primary px-4 py-3 rounded-lg font-bold hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-sm">map</span>
+                                Google Maps
+                            </button>
+<button class="bg-primary text-on-primary px-4 py-3 rounded-lg font-bold hover:bg-primary-container transition-all shadow-lg shadow-primary/20">
+                                Call to Book
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="bg-primary-container text-on-primary-container py-20 px-6 overflow-hidden relative">
+<div class="max-w-[1200px] mx-auto text-center relative z-10">
+<h2 class="font-h2 text-h1 mb-6">Experience the Hearth</h2>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto mb-10 opacity-90">
+                    Join us for an unforgettable Italian dinner tonight. Authentic pasta, risotto, and the warmth of Taichung hospitality.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="bg-surface text-primary px-10 py-4 rounded-lg font-bold text-lg hover:bg-surface-container-high transition-all">Book Now</button>
+<button class="border border-on-primary-container text-on-primary-container px-10 py-4 rounded-lg font-bold text-lg hover:bg-on-primary-container/10 transition-all">View Menu</button>
+</div>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary-fixed opacity-10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-on-primary-fixed opacity-20 rounded-full blur-3xl"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-6 md:px-12 max-w-[1200px] mx-auto text-center md:text-left">
+<div class="flex flex-col gap-2">
+<div class="text-xl font-bold font-serif text-stone-800 dark:text-stone-200">Artdini</div>
+<p class="font-serif text-sm text-stone-500 dark:text-stone-400">© 2024 Artdini Italian Pasta House. Crafted in Taichung.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-serif text-sm">
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-700 underline decoration-orange-300 underline-offset-4" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-700 underline decoration-orange-300 underline-offset-4" href="#">Terms of Service</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-700 underline decoration-orange-300 underline-offset-4" href="#">Careers</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-700 underline decoration-orange-300 underline-offset-4" href="#">Contact Us</a>
+</div>
+<div class="flex gap-4">
+<a class="text-orange-800 dark:text-orange-500 hover:opacity-80 transition-all" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-orange-800 dark:text-orange-500 hover:opacity-80 transition-all" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+</footer>
+</body></html>
